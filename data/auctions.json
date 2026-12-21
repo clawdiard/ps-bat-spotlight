@@ -1,227 +1,227 @@
 {
-  "fetchedAt": "2026-12-15T01:20:22.577Z",
-  "weekOf": "December 14, 2026 – December 20, 2026",
+  "fetchedAt": "2026-12-21T14:53:11.457Z",
+  "weekOf": "December 21, 2026 – December 27, 2026",
   "totalAuctions": 20,
   "auctions": [
     {
-      "year": "2002",
-      "title": "8k-Mile 2002 Ferrari 575M Maranello 6-Speed",
-      "url": "https://bringatrailer.com/listing/2002-ferrari-575m-maranello-55/",
+      "year": "1995",
+      "title": "Mercedes-Benz SL500 at No Reserve",
+      "url": "https://bringatrailer.com/listing/1995-mercedes-benz-sl500-82/",
       "image": null,
       "price": null,
       "bids": null,
       "category": "european",
       "description": "",
-      "date": "Tue, 15 Dec 2026 01:00:17 +0000"
+      "date": "Mon, 21 Dec 2026 14:50:09 +0000"
     },
     {
-      "year": "2020",
-      "title": "McLaren 620R",
-      "url": "https://bringatrailer.com/listing/2020-mclaren-620r-6/",
+      "year": "1974",
+      "title": "Porsche 911 Carrera RSR 3.0 Operating Manual at No Reserve",
+      "url": "https://bringatrailer.com/listing/manual-3/",
+      "image": null,
+      "price": null,
+      "bids": null,
+      "category": "european",
+      "description": "",
+      "date": "Mon, 21 Dec 2026 14:40:18 +0000"
+    },
+    {
+      "year": "1991",
+      "title": "30-Years-Owned, 21k-Mile 1991 Mercury Capri XR2 5-Speed",
+      "url": "https://bringatrailer.com/listing/1991-mercury-capri-18/",
       "image": null,
       "price": null,
       "bids": null,
       "category": "american",
       "description": "",
-      "date": "Tue, 15 Dec 2026 00:59:30 +0000"
+      "date": "Mon, 21 Dec 2026 14:30:02 +0000"
     },
     {
-      "year": "2006",
-      "title": "Ford GT Heritage Edition",
-      "url": "https://bringatrailer.com/listing/2006-ford-gt-240/",
+      "year": "1976",
+      "title": "Honda CB750 at No Reserve",
+      "url": "https://bringatrailer.com/listing/1976-honda-cb750-36/",
+      "image": null,
+      "price": null,
+      "bids": null,
+      "category": "japanese",
+      "description": "",
+      "date": "Mon, 21 Dec 2026 14:20:14 +0000"
+    },
+    {
+      "year": "2013",
+      "title": "Porsche Cayenne Turbo",
+      "url": "https://bringatrailer.com/listing/2013-porsche-cayenne-turbo-39/",
+      "image": null,
+      "price": null,
+      "bids": null,
+      "category": "european",
+      "description": "",
+      "date": "Mon, 21 Dec 2026 14:10:09 +0000"
+    },
+    {
+      "year": "2012",
+      "title": "32k-Mile 2012 Mazda MX-5 Miata Sport 5-Speed",
+      "url": "https://bringatrailer.com/listing/2012-mazda-mx-5-miata-32/",
+      "image": null,
+      "price": null,
+      "bids": null,
+      "category": "japanese",
+      "description": "",
+      "date": "Mon, 21 Dec 2026 14:00:05 +0000"
+    },
+    {
+      "year": "1997",
+      "title": "Ford F-250 HD XLT Crew Cab Power Stroke 4&#215;4",
+      "url": "https://bringatrailer.com/listing/1997-ford-f-250-452/",
       "image": null,
       "price": null,
       "bids": null,
       "category": "american",
       "description": "",
-      "date": "Tue, 15 Dec 2026 00:59:12 +0000"
+      "date": "Mon, 21 Dec 2026 13:50:10 +0000"
+    },
+    {
+      "year": "1968",
+      "title": "Chevrolet Camaro Coupe at No Reserve",
+      "url": "https://bringatrailer.com/listing/1968-chevrolet-camaro-488/",
+      "image": null,
+      "price": null,
+      "bids": null,
+      "category": "american",
+      "description": "",
+      "date": "Mon, 21 Dec 2026 13:40:01 +0000"
+    },
+    {
+      "year": "1969",
+      "title": "Toyota Land Cruiser FJ40 at No Reserve",
+      "url": "https://bringatrailer.com/listing/1969-toyota-land-cruiser-fj40-95-2/",
+      "image": null,
+      "price": null,
+      "bids": null,
+      "category": "japanese",
+      "description": "",
+      "date": "Mon, 21 Dec 2026 13:30:00 +0000"
+    },
+    {
+      "year": "1956",
+      "title": "Ex-Eddie Van Halen 1956 Chevrolet Bel Air Nomad",
+      "url": "https://bringatrailer.com/listing/1956-chevrolet-nomad-32/",
+      "image": null,
+      "price": null,
+      "bids": null,
+      "category": "american",
+      "description": "",
+      "date": "Mon, 21 Dec 2026 13:25:03 +0000"
     },
     {
       "year": "1971",
-      "title": "Pontiac LeMans Sport Convertible",
-      "url": "https://bringatrailer.com/listing/1971-pontiac-lemans-15/",
+      "title": "RS-Style, 2.7L MFI-Powered 1971 Porsche 911E Coupe",
+      "url": "https://bringatrailer.com/listing/1971-porsche-911e-coupe-4/",
+      "image": null,
+      "price": null,
+      "bids": null,
+      "category": "european",
+      "description": "",
+      "date": "Mon, 21 Dec 2026 13:15:04 +0000"
+    },
+    {
+      "year": "",
+      "title": "184 BaT Auctions Closing Today",
+      "url": "https://bringatrailer.com/auctions/",
       "image": null,
       "price": null,
       "bids": null,
       "category": "american",
       "description": "",
-      "date": "Tue, 15 Dec 2026 00:59:09 +0000"
+      "date": "Mon, 21 Dec 2026 13:00:00 +0000"
     },
     {
-      "year": "2004",
-      "title": "One-Owner 2004 Honda Rune",
-      "url": "https://bringatrailer.com/listing/2004-honda-rune-73/",
+      "year": "1991",
+      "title": "44k-Mile 1991 Porsche 911 Turbo",
+      "url": "https://bringatrailer.com/listing/1991-porsche-911-turbo-111/",
+      "image": null,
+      "price": null,
+      "bids": null,
+      "category": "european",
+      "description": "",
+      "date": "Mon, 21 Dec 2026 00:50:13 +0000"
+    },
+    {
+      "year": "1972",
+      "title": "Coyote-Powered 1972 Ford Bronco",
+      "url": "https://bringatrailer.com/listing/1972-ford-bronco-290/",
+      "image": null,
+      "price": null,
+      "bids": null,
+      "category": "american",
+      "description": "",
+      "date": "Mon, 21 Dec 2026 00:40:03 +0000"
+    },
+    {
+      "year": "2024",
+      "title": "Mini Cooper Hardtop 2-Door 6-Speed",
+      "url": "https://bringatrailer.com/listing/2024-mini-cooper/",
+      "image": null,
+      "price": null,
+      "bids": null,
+      "category": "european",
+      "description": "",
+      "date": "Mon, 21 Dec 2026 00:00:15 +0000"
+    },
+    {
+      "year": "2013",
+      "title": "Audi A8L 4.0T",
+      "url": "https://bringatrailer.com/listing/2013-audi-a8l-7/",
+      "image": null,
+      "price": null,
+      "bids": null,
+      "category": "european",
+      "description": "",
+      "date": "Sun, 20 Dec 2026 23:30:06 +0000"
+    },
+    {
+      "year": "1991",
+      "title": "Honda Civic Si at No Reserve",
+      "url": "https://bringatrailer.com/listing/1991-honda-civic-si-24/",
       "image": null,
       "price": null,
       "bids": null,
       "category": "japanese",
       "description": "",
-      "date": "Tue, 15 Dec 2026 00:58:09 +0000"
+      "date": "Sun, 20 Dec 2026 23:00:07 +0000"
     },
     {
-      "year": "1992",
-      "title": "Euro 1992 Mercedes-Benz 300CE 5-Speed at No Reserve",
-      "url": "https://bringatrailer.com/listing/1992-mercedes-benz-300ce-6464/",
+      "year": "",
+      "title": "Ferrari Tool &#038; Jack Kits at No Reserve",
+      "url": "https://bringatrailer.com/listing/tool-kit-207/",
       "image": null,
       "price": null,
       "bids": null,
       "category": "european",
       "description": "",
-      "date": "Tue, 15 Dec 2026 00:57:07 +0000"
-    },
-    {
-      "year": "1992",
-      "title": "26k-Kilometer 1992 Porsche 911 Carrera RS",
-      "url": "https://bringatrailer.com/listing/1992-porsche-911-carrera-rs-3-2/",
-      "image": null,
-      "price": null,
-      "bids": null,
-      "category": "european",
-      "description": "",
-      "date": "Tue, 15 Dec 2026 00:56:16 +0000"
-    },
-    {
-      "year": "2022",
-      "title": "1,300-Mile 2022 Ferrari F8 Tributo",
-      "url": "https://bringatrailer.com/listing/2022-ferrari-f8-tributo-26/",
-      "image": null,
-      "price": null,
-      "bids": null,
-      "category": "european",
-      "description": "",
-      "date": "Tue, 15 Dec 2026 00:55:15 +0000"
-    },
-    {
-      "year": "2008",
-      "title": "40k-Mile 2008 Mazda MX-5 Miata Grand Touring PRHT 6-Speed",
-      "url": "https://bringatrailer.com/listing/2008-mazda-mx-5-miata-78/",
-      "image": null,
-      "price": null,
-      "bids": null,
-      "category": "japanese",
-      "description": "",
-      "date": "Tue, 15 Dec 2026 00:51:02 +0000"
-    },
-    {
-      "year": "2010",
-      "title": "7k-Mile 2010 Porsche 911 GT3",
-      "url": "https://bringatrailer.com/listing/2010-porsche-911-gt3-94/",
-      "image": null,
-      "price": null,
-      "bids": null,
-      "category": "european",
-      "description": "",
-      "date": "Tue, 15 Dec 2026 00:50:01 +0000"
+      "date": "Sun, 20 Dec 2026 22:00:05 +0000"
     },
     {
       "year": "2003",
-      "title": "Porsche 911 Carrera 4 Cabriolet Gemballa Turbolook 6-Speed",
-      "url": "https://bringatrailer.com/listing/2003-porsche-911-carrera-4-cabriolet-44/",
+      "title": "14k-Mile 2003 Porsche 911 Carrera Cabriolet 6-Speed",
+      "url": "https://bringatrailer.com/listing/2003-porsche-911-carrera-cabriolet-102/",
       "image": null,
       "price": null,
       "bids": null,
       "category": "european",
       "description": "",
-      "date": "Tue, 15 Dec 2026 00:47:17 +0000"
+      "date": "Sun, 20 Dec 2026 21:00:12 +0000"
     },
     {
-      "year": "2004",
-      "title": "Chevrolet SSR at No Reserve",
-      "url": "https://bringatrailer.com/listing/2004-chevrolet-ssr-167/",
+      "year": "2006",
+      "title": "Single-Family-Owned 2006 Cadillac XLR Star Black Limited Edition",
+      "url": "https://bringatrailer.com/listing/2006-cadillac-xlr-76/",
       "image": null,
       "price": null,
       "bids": null,
       "category": "american",
       "description": "",
-      "date": "Tue, 15 Dec 2026 00:47:15 +0000"
-    },
-    {
-      "year": "",
-      "title": "Three-Piece Luggage Collection for Ferrari 456 GT by Schedoni at No Reserve",
-      "url": "https://bringatrailer.com/listing/luggage-228/",
-      "image": null,
-      "price": null,
-      "bids": null,
-      "category": "european",
-      "description": "",
-      "date": "Tue, 15 Dec 2026 00:46:33 +0000"
-    },
-    {
-      "year": "2007",
-      "title": "Vespa GT60 Limited Edition at No Reserve",
-      "url": "https://bringatrailer.com/listing/2007-piaggio-vespa-gt60/",
-      "image": null,
-      "price": null,
-      "bids": null,
-      "category": "american",
-      "description": "",
-      "date": "Tue, 15 Dec 2026 00:46:31 +0000"
-    },
-    {
-      "year": "2017",
-      "title": "Audi Q7 3.0T Premium Plus",
-      "url": "https://bringatrailer.com/listing/2017-audi-q7-35/",
-      "image": null,
-      "price": null,
-      "bids": null,
-      "category": "european",
-      "description": "",
-      "date": "Tue, 15 Dec 2026 00:46:15 +0000"
-    },
-    {
-      "year": "1973",
-      "title": "Ford F-350 Ranger Super Camper Special at No Reserve",
-      "url": "https://bringatrailer.com/listing/1973-ford-f-350-17/",
-      "image": null,
-      "price": null,
-      "bids": null,
-      "category": "american",
-      "description": "",
-      "date": "Tue, 15 Dec 2026 00:46:03 +0000"
-    },
-    {
-      "year": "1965",
-      "title": "4k-Mile 1965 Mercury Monterey 2-Door Fastback Hardtop at No Reserve",
-      "url": "https://bringatrailer.com/listing/1965-mercury-monterey-3/",
-      "image": null,
-      "price": null,
-      "bids": null,
-      "category": "american",
-      "description": "",
-      "date": "Tue, 15 Dec 2026 00:46:00 +0000"
-    },
-    {
-      "year": "1967",
-      "title": "Jeep Jeepster Commando V6 3-Speed",
-      "url": "https://bringatrailer.com/listing/1967-jeep-jeepster-commando-10/",
-      "image": null,
-      "price": null,
-      "bids": null,
-      "category": "american",
-      "description": "",
-      "date": "Tue, 15 Dec 2026 00:45:46 +0000"
-    },
-    {
-      "year": "1955",
-      "title": "502-Powered 1955 Chevrolet 210 2-Door Sedan",
-      "url": "https://bringatrailer.com/listing/1955-chevrolet-210-94/",
-      "image": null,
-      "price": null,
-      "bids": null,
-      "category": "american",
-      "description": "",
-      "date": "Tue, 15 Dec 2026 00:45:43 +0000"
-    },
-    {
-      "year": "",
-      "title": "17×7.5″ BMW Style 22 Wheels for E36 M3 at No Reserve",
-      "url": "https://bringatrailer.com/listing/wheels-803/",
-      "image": null,
-      "price": null,
-      "bids": null,
-      "category": "european",
-      "description": "",
-      "date": "Tue, 15 Dec 2026 00:45:32 +0000"
+      "date": "Sun, 20 Dec 2026 20:00:11 +0000"
     }
   ]
 }
